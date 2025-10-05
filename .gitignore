@@ -1,0 +1,4 @@
+.venv/
+forms.db
+.env
+__pycache__
